@@ -1,0 +1,6 @@
+name = "Mistria XP Boost"
+author = "phrenzia"
+version = "0.1.0"
+minInstallerVersion = "0.19.0"
+manifestVersion = 1
+requires_hooks = ["player.xp_delta"]
